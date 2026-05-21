@@ -1,4 +1,11 @@
-# AyED
-Nombre:Joaquin Correa
-Codigo de comision:K1041
-g++ --version
+# Trabajo Práctico 0 - Algoritmos y Estructuras de Datos
+
+* **Nombre:** Joaquín Correa (Grupo 6)
+* **Comisión:** [K1041]
+
+## Versión del Compilador:
+(g++.exe (Rev8, Built by MSYS2 project) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.)
+
